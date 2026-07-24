@@ -5,7 +5,7 @@
 🎓 B.Tech EEE — Amrita Vishwa Vidyapeetham &nbsp;|&nbsp; Erasmus Scholar — Grenoble-INP Phelma, France
 📄 2× IEEE Published Researcher — IPMSM Demagnetization Fault Detection (FEA + ML)
 🔧 Robert Bosch · Schneider Electric · AInsurCo (Database Architect)
-🎯 Targeting: Embedded Systems · Automotive Electronics · Motor Control · EV Powertrain Engineering
+🎯 Targeting: Embedded Systems · PCB Design · Automotive Electronics · Power Electronics · Semiconductor Hardware · EV Powertrain Engineering
 
 ---
 
@@ -14,7 +14,7 @@
 - ⚡ Developed and validated **Embedded C firmware** modules for **CAN communication** on live **HV testbeds** at Robert Bosch — analyzed 100+ CAN frames using **CANalyzer** across EV benchmarking infrastructure and VCU interfaces
 - 🧲 Authored **2 IEEE papers** on IPMSM demagnetization fault detection combining **Finite Element Analysis (ANSYS Motor-CAD)** with machine learning
 - 🧪 Completed **Erasmus Exchange** in Nanotechnology at Grenoble-INP Phelma — coursework in Advanced CMOS, VLSI, Spintronics, Semiconductor Physics, Nanoelectronics
-- 🗄️ Currently designing relational database schemas and Python automation at **AInsurCo, London (Remote)**
+- 🗄️ Currently designing relational database schemas, SQL architectures, and Python automation at **AInsurCo (London, Remote)** while actively building embedded hardware, PCB design, and power electronics projects for my engineering portfolio.
 - 🌍 English (C1 · IELTS 7.0) · Tamil (Native) · Telugu (Native) · Deutsch (A1 · Goethe)
 
 ---
@@ -28,30 +28,49 @@
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Engineering Projects
 
 | Project | Stack | Highlight |
 |---------|-------|-----------|
-| **IPMSM Demagnetization Fault Prediction** | ANSYS Motor-CAD · Python · ML | Trained models across 10+ fault-severity classes from FEM-simulated datasets for EV-class motors |
-| **SOH Prediction — LiFePO4 Batteries** | Raspberry Pi 4 · Python | Regression pipeline on 50+ charge/discharge cycles for EV Battery Management Systems |
-| **32-bit RISC Processor Subsystems** | Verilog · Vivado | Designed ALU, data memory & register file; synthesized on FPGA for timing/resource comparison |
-| **MTJ-based Random Number Generator** | Python · Stochastic Modelling | Tested across 25+ simulation trials for low-power embedded applications |
+| **🔋 Li-Ion Battery Protection PCB** | **KiCad 9 · LTspice · PCB Design · Gerbers** | Designed a **manufacturing-ready 90 × 40 mm PCB** featuring reverse-current protection, battery voltage monitoring, ground plane optimization, DRC verification, LTspice simulation, Gerber generation, and complete engineering documentation. |
+| **⚡ IPMSM Demagnetization Fault Prediction** | ANSYS Motor-CAD · Python · Machine Learning | Developed machine learning models using FEM-generated datasets across multiple demagnetization severity levels for EV traction motors. |
+| **🔋 SOH Prediction — LiFePO₄ Batteries** | Raspberry Pi 4 · Python · ML | Built a regression pipeline to estimate battery State-of-Health from charge/discharge cycles for Battery Management Systems. |
+| **🖥️ 32-bit RISC Processor Subsystems** | Verilog · Vivado | Designed and verified ALU, Register File, and Data Memory modules for FPGA implementation and performance comparison. |
+| **🎲 MTJ-based Random Number Generator** | Python · Stochastic Modelling | Simulated stochastic magnetic tunnel junction switching for low-power embedded security applications. |
+
+---
+
+## 🛠️ Hardware Design Experience
+
+- 🔋 Designed a complete **manufacturing-ready PCB** using **KiCad 9**
+- ⚡ Created professional electrical schematics following industry practices
+- 📐 Optimized PCB component placement and manual routing
+- 🌐 Implemented copper ground planes and power/signal net classes
+- 🧪 Verified designs using ERC, DRC, LTspice simulation, and Gerber Viewer
+- 📦 Generated fabrication-ready Gerber, Excellon Drill, BOM, and engineering documentation
+- 🔧 Experienced with Embedded Hardware, Automotive Electronics, Power Electronics, and Electronic Prototyping
 
 ---
 
 ## 💻 Tech Stack
 
-### Embedded & Hardware
-![C](https://img.shields.io/badge/Embedded_C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Verilog](https://img.shields.io/badge/Verilog-FF6600?style=for-the-badge&logo=intel&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
+### 🔌 Embedded & Hardware
+![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-FF6600?style=for-the-badge)
+![KiCad](https://img.shields.io/badge/KiCad-314CB6?style=for-the-badge&logo=kicad&logoColor=white)
+![LTspice](https://img.shields.io/badge/LTspice-900000?style=for-the-badge)
+![PCB Design](https://img.shields.io/badge/PCB_Design-0A7EA4?style=for-the-badge)
+![Circuit Design](https://img.shields.io/badge/Circuit_Design-3B82F6?style=for-the-badge)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 ![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
 
 ### Automotive & EV Tools
 ![CANalyzer](https://img.shields.io/badge/CANalyzer-004B87?style=for-the-badge&logo=vector&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB%2FSimulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 ![ANSYS](https://img.shields.io/badge/ANSYS_Motor--CAD-FFB71B?style=for-the-badge&logo=ansys&logoColor=black)
+![Gerber](https://img.shields.io/badge/Gerber-F97316?style=for-the-badge)
+![ERC/DRC](https://img.shields.io/badge/ERC%20%2F%20DRC-22C55E?style=for-the-badge)
 
 ### Programming & ML
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -93,4 +112,18 @@
 
 ---
 
-*"From atomic lattices to system architectures — engineering at every scale."*
+---
+
+## ⭐ Featured Repository
+
+🔋 **Li-Ion Battery Protection PCB**
+
+A manufacturing-ready PCB designed using **KiCad 9**, featuring reverse-current protection, battery voltage monitoring, LTspice simulation, Gerber generation, fabrication package, engineering documentation, and GitHub-ready project organization.
+
+➡️ **Repository:**
+
+https://github.com/imguxuuuu/Battery-Protection-PCB
+
+---
+
+> **"Engineering intelligence from atomic lattices to embedded systems, power electronics, and scalable hardware."**
