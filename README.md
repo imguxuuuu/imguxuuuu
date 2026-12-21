@@ -1,20 +1,22 @@
 # Hi, I'm Gururaghuraman Sethuraman 👋
 
-**Embedded Systems & Electrical Engineer** · EV Powertrain · Motor Control · Nanotechnology
+**Semiconductor Devices · Nanoelectronics · Electrical Engineering**
 
 🎓 B.Tech EEE — Amrita Vishwa Vidyapeetham &nbsp;|&nbsp; Erasmus Scholar — Grenoble-INP Phelma, France
+🎓 Admitted — M.S. Microelectronics & Semiconductor Engineering · University at Buffalo · Spring 2027 *(Visa slot pending)*
 📄 2× IEEE Published Researcher — IPMSM Demagnetization Fault Detection (FEA + ML)
 🔧 Robert Bosch · Schneider Electric · AInsurCo (Database Architect)
-🎯 Targeting: Embedded Systems · PCB Design · Automotive Electronics · Power Electronics · Semiconductor Hardware · EV Powertrain Engineering
+🎯 Targeting: Semiconductor Devices · Process Engineering · Nanoelectronics · VLSI · Semiconductor Manufacturing
 
 ---
 
 ## 🔬 About Me
 
-- ⚡ Developed and validated **Embedded C firmware** modules for **CAN communication** on live **HV testbeds** at Robert Bosch — analyzed 100+ CAN frames using **CANalyzer** across EV benchmarking infrastructure and VCU interfaces
-- 🧲 Authored **2 IEEE papers** on IPMSM demagnetization fault detection combining **Finite Element Analysis (ANSYS Motor-CAD)** with machine learning
-- 🧪 Completed **Erasmus Exchange** in Nanotechnology at Grenoble-INP Phelma — coursework in Advanced CMOS, VLSI, Spintronics, Semiconductor Physics, Nanoelectronics
-- 🗄️ Currently designing relational database schemas, SQL architectures, and Python automation at **AInsurCo (London, Remote)** while actively building embedded hardware, PCB design, and power electronics projects for my engineering portfolio.
+- 🧪 Completed **Erasmus Exchange** in Semiconductor Devices & Nanoelectronics at **Grenoble-INP Phelma** — Europe's foremost institution for semiconductor science and microsystems engineering. Studied Advanced CMOS, Semiconductor Physics, Nanoelectronics, VLSI, Microsystems, and Spintronics. The turning point that redirected my engineering trajectory.
+- 🎓 Admitted to **M.S. in Engineering Science (Microelectronics & Semiconductor Engineering)** at the **University at Buffalo** — Spring 2027. Currently awaiting visa slot booking.
+- 📄 Authored **2 IEEE papers** on IPMSM demagnetization fault detection combining **Finite Element Analysis (ANSYS Motor-CAD)** with machine learning
+- ⚡ Developed and validated **Embedded C firmware** modules for **CAN communication** on live **HV testbeds** at **Robert Bosch** — analyzed 100+ CAN frames using **CANalyzer** across EV benchmarking infrastructure and VCU interfaces
+- 🗄️ Currently designing relational database schemas, SQL architectures, and Python automation at **AInsurCo (London, Remote)**
 - 🌍 English (C1 · IELTS 7.0) · Tamil (Native) · Telugu (Native) · Deutsch (A1 · Goethe)
 
 ---
@@ -32,7 +34,7 @@
 
 | Project | Stack | Highlight |
 |---------|-------|-----------|
-| **🔋 Li-Ion Battery Protection PCB** | **KiCad 9 · LTspice · PCB Design · Gerbers** | Designed a **manufacturing-ready 90 × 40 mm PCB** featuring reverse-current protection, battery voltage monitoring, ground plane optimization, DRC verification, LTspice simulation, Gerber generation, and complete engineering documentation. |
+| **🔋 Li-Ion Battery Protection PCB** | **KiCad 9 · LTspice · PCB Design · Gerbers** | Designed a **manufacturing-ready 90 × 40 mm PCB** featuring reverse-current protection, 500 mA resettable polyfuse, battery voltage monitoring, ground plane optimization, DRC verification, LTspice simulation, Gerber generation, and complete engineering documentation. |
 | **⚡ IPMSM Demagnetization Fault Prediction** | ANSYS Motor-CAD · Python · Machine Learning | Developed machine learning models using FEM-generated datasets across multiple demagnetization severity levels for EV traction motors. |
 | **🔋 SOH Prediction — LiFePO₄ Batteries** | Raspberry Pi 4 · Python · ML | Built a regression pipeline to estimate battery State-of-Health from charge/discharge cycles for Battery Management Systems. |
 | **🖥️ 32-bit RISC Processor Subsystems** | Verilog · Vivado | Designed and verified ALU, Register File, and Data Memory modules for FPGA implementation and performance comparison. |
@@ -53,6 +55,14 @@
 ---
 
 ## 💻 Tech Stack
+
+### 🔬 Semiconductor & Electronics
+![Semiconductor Physics](https://img.shields.io/badge/Semiconductor_Physics-6366F1?style=for-the-badge)
+![Nanoelectronics](https://img.shields.io/badge/Nanoelectronics-8B5CF6?style=for-the-badge)
+![Advanced CMOS](https://img.shields.io/badge/Advanced_CMOS-7C3AED?style=for-the-badge)
+![VLSI](https://img.shields.io/badge/VLSI-5B21B6?style=for-the-badge)
+![Microsystems](https://img.shields.io/badge/Microsystems-4C1D95?style=for-the-badge)
+![Spintronics](https://img.shields.io/badge/Spintronics-6D28D9?style=for-the-badge)
 
 ### 🔌 Embedded & Hardware
 ![Embedded C](https://img.shields.io/badge/Embedded_C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -112,18 +122,14 @@
 
 ---
 
----
-
 ## ⭐ Featured Repository
 
 🔋 **Li-Ion Battery Protection PCB**
 
-A manufacturing-ready PCB designed using **KiCad 9**, featuring reverse-current protection, battery voltage monitoring, LTspice simulation, Gerber generation, fabrication package, engineering documentation, and GitHub-ready project organization.
+A manufacturing-ready PCB designed using **KiCad 9**, featuring reverse-current protection, 500 mA resettable polyfuse, battery voltage monitoring, LTspice simulation, Gerber generation, fabrication package, engineering documentation, and GitHub-ready project organization.
 
-➡️ **Repository:**
-
-https://github.com/imguxuuuu/Battery-Protection-PCB
+➡️ **Repository:** https://github.com/imguxuuuu/Battery-Protection-PCB
 
 ---
 
-> **"Engineering intelligence from atomic lattices to embedded systems, power electronics, and scalable hardware."**
+> *"From atomic lattices to semiconductor devices — engineering the physics that defines the next generation of hardware."*
