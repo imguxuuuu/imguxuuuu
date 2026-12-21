@@ -4,8 +4,8 @@
 
 🎓 B.Tech EEE — Amrita Vishwa Vidyapeetham &nbsp;|&nbsp; Erasmus Scholar — Grenoble-INP Phelma, France
 🎓 Admitted — M.S. Microelectronics & Semiconductor Engineering · University at Buffalo · Spring 2027 *(Visa slot pending)*
-📄 2× IEEE Published Researcher — IPMSM Demagnetization Fault Detection (FEA + ML)
-🔧 Robert Bosch · Schneider Electric · AInsurCo (Database Architect)
+📄 1× IEEE Published Researcher — IPMSM Demagnetization Fault Detection (FEA + ML) · Best Paper Award
+🔧 Robert Bosch · Schneider Electric · AInsurCo (Data Engineer)
 🎯 Targeting: Semiconductor Devices · Process Engineering · Nanoelectronics · VLSI · Semiconductor Manufacturing
 
 ---
@@ -14,19 +14,19 @@
 
 - 🧪 Completed **Erasmus Exchange** in Semiconductor Devices & Nanoelectronics at **Grenoble-INP Phelma** — Europe's foremost institution for semiconductor science and microsystems engineering. Studied Advanced CMOS, Semiconductor Physics, Nanoelectronics, VLSI, Microsystems, and Spintronics. The turning point that redirected my engineering trajectory.
 - 🎓 Admitted to **M.S. in Engineering Science (Microelectronics & Semiconductor Engineering)** at the **University at Buffalo** — Spring 2027. Currently awaiting visa slot booking.
-- 📄 Authored **2 IEEE papers** on IPMSM demagnetization fault detection combining **Finite Element Analysis (ANSYS Motor-CAD)** with machine learning
+- 📄 Authored **1 IEEE-published paper** (+ 1 pending) on IPMSM demagnetization fault detection combining **Finite Element Analysis (ANSYS Motor-CAD)** with machine learning — received **Best Paper Award at IEEE CONECCT 2025**. Team Lead, 4-member research group.
 - ⚡ Developed and validated **Embedded C firmware** modules for **CAN communication** on live **HV testbeds** at **Robert Bosch** — analyzed 100+ CAN frames using **CANalyzer** across EV benchmarking infrastructure and VCU interfaces
-- 🗄️ Currently designing relational database schemas, SQL architectures, and Python automation at **AInsurCo (London, Remote)**
+- 🗄️ Currently working as **Data Engineer** at **AInsurCo (London, Remote)** — architected 20+ relational database schemas, authored 50+ SQL stored procedures, and engineered 15+ Python batch automation scripts (Celery)
 - 🌍 English (C1 · IELTS 7.0) · Tamil (Native) · Telugu (Native) · Deutsch (A1 · Goethe)
 
 ---
 
 ## 📄 IEEE Publications
 
-| Year | Title | Venue |
-|------|-------|-------|
-| 2025 | Demagnetization in V-shaped IPMSM: A Fusion of Finite Element Analysis and Machine Learning | **IEEE CONECCT 2025** |
-| 2025 | Machine Learning-based Analysis on Non-uniform Demagnetization Fault in IPMSM Using FEM | **ICPERS 2025** |
+| Year | Title | Venue | Status |
+|------|-------|-------|--------|
+| 2025 | [Demagnetization in V-shaped IPMSM: A Fusion of Finite Element Analysis and Machine Learning](https://ieeexplore.ieee.org/document/11306357) | **IEEE CONECCT 2025** | Published · Best Paper Award |
+| 2025 | Machine Learning-based Analysis on Non-uniform Demagnetization Fault in IPMSM Using FEM | **ICPERS 2025** | Pending Publication |
 
 ---
 
@@ -36,9 +36,9 @@
 |---------|-------|-----------|
 | **🔋 Li-Ion Battery Protection PCB** | **KiCad 9 · LTspice · PCB Design · Gerbers** | Designed a **manufacturing-ready 90 × 40 mm PCB** featuring reverse-current protection, 500 mA resettable polyfuse, battery voltage monitoring, ground plane optimization, DRC verification, LTspice simulation, Gerber generation, and complete engineering documentation. |
 | **⚡ IPMSM Demagnetization Fault Prediction** | ANSYS Motor-CAD · Python · Machine Learning | Developed machine learning models using FEM-generated datasets across multiple demagnetization severity levels for EV traction motors. |
-| **🔋 SOH Prediction — LiFePO₄ Batteries** | Raspberry Pi 4 · Python · ML | Built a regression pipeline to estimate battery State-of-Health from charge/discharge cycles for Battery Management Systems. |
-| **🖥️ 32-bit RISC Processor Subsystems** | Verilog · Vivado | Designed and verified ALU, Register File, and Data Memory modules for FPGA implementation and performance comparison. |
-| **🎲 MTJ-based Random Number Generator** | Python · Stochastic Modelling | Simulated stochastic magnetic tunnel junction switching for low-power embedded security applications. |
+| **🔋 SOH Prediction — LiFePO₄ Batteries** | Raspberry Pi 4 · Python · ML | Built a regression pipeline trained on **50+ charge/discharge cycles** to estimate battery State-of-Health for EV battery management systems. |
+| **🖥️ 32-bit RISC Processor Subsystems** | Verilog HDL · Vivado | Designed **3 core subsystems** (ALU, data memory, register file) validated across multiple FPGA configurations for timing and resource-utilisation benchmarking. |
+| **🎲 MTJ-based Stochastic RNG** | Python · Stochastic Modelling | Developed a numerical solver for the **Landau-Lifshitz-Gilbert (LLG) equation** to simulate stochastic MTJ switching — Erasmus Exchange research at Grenoble-INP Phelma (2025). |
 
 ---
 
